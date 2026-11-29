@@ -222,6 +222,7 @@ to match, what to report, and why two runs of the same setup can differ.
 
 - **Understanding the code.** The [paper](https://arxiv.org/abs/2611.24313) explains the method. The guides in [`docs/`](docs/) cover [models](docs/models.md), [strategies](docs/strategies.md), [new benchmarks](docs/extending.md), [comparing results](docs/reproducing.md), [code names](docs/glossary.md) and [release notes](docs/release-notes.md).
 - **Issues and bugs.** We highly recommend debugging with [Claude Code](https://claude.com/claude-code) or any of Anthropic's [Claude models](https://platform.claude.com/docs/en/models/overview). Claude Code can read the code, rerun the failing command and run the tests.
+- **Questions and bug reports.** Ask questions in [Discussions](https://github.com/stevendamianakis/autopi/discussions) and report bugs in [Issues](https://github.com/stevendamianakis/autopi/issues/new/choose).
 - **Anything else.** Feel free to email Stavros Damianakis at [sdamiana@usc.edu](mailto:sdamiana@usc.edu) anytime.
 
 <details>

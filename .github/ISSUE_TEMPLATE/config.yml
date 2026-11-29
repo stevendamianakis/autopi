@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions
+    url: https://github.com/stevendamianakis/autopi/discussions/categories/q-a
+    about: Ask about the method or how to set up and run AutoPI.

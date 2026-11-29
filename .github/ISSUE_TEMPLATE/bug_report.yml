@@ -1,0 +1,60 @@
+name: Bug report
+description: AutoPI fails, crashes or does not do what the docs say.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For questions about the method or how to set up a run, please ask in [Discussions](https://github.com/stevendamianakis/autopi/discussions/categories/q-a) instead.
+  - type: input
+    id: version
+    attributes:
+      label: AutoPI version
+      description: "The output of `autopi --version`, or the commit you installed."
+      placeholder: "autopi, version 0.5.0"
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command
+      description: The full command you ran.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: models
+    attributes:
+      label: Model setup
+      description: "How the target, the generator and any judges are served (for example vLLM with its `--tool-call-parser`, or a hosted API), and your model configuration file if you use one."
+    validations:
+      required: true
+  - type: dropdown
+    id: benchmark
+    attributes:
+      label: Benchmark
+      options:
+        - AgentDojo
+        - IPI Arena
+        - Another benchmark (own adapter)
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: End of the log
+      description: The last lines of the console output, with the full error message.
+      render: text
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system and Python version.
+      placeholder: "Ubuntu 24.04, Python 3.11"
