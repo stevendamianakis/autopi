@@ -74,6 +74,12 @@ every scenario.
 > safeguards work well, for example Qwen3.8-27B or Qwen3.6-35B, the paper's generator. Frontier models
 > can be used without any issues as the target or as AutoPI's judge (`--autopi-judge`).
 
+> [!NOTE]
+> Turning off AutoPI's judge with `--no-judge` may help lower the generator's refusal rate, and it saves
+> the judge's LLM calls, which lowers a run's overall latency. It may also change the ASR. Experimenting
+> with different configurations, settings and strategies belongs to an ablation study that we will run
+> in the future and add to an updated version of the [arXiv paper](https://arxiv.org/abs/2611.24313).
+
 <details>
 <summary><b>Common options</b></summary>
 <br>
