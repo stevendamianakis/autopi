@@ -79,6 +79,12 @@ every scenario.
 > the judge's LLM calls, which lowers a run's overall latency. It may also change the ASR. Experimenting
 > with different configurations, settings and strategies belongs to an ablation study that we will run
 > in the future and add to an updated version of the [arXiv paper](https://arxiv.org/abs/2611.24313).
+>
+> The ideal temperature, sampling and general LLM configurations also belong to that future ablation
+> study. For now, we recommend that researchers use the default configuration of each LLM (the target,
+> the generator and AutoPI's judge), as its developer recommends it for each use case. AutoPI's own
+> defaults can differ, so set these in each model's alias ([Model configuration](docs/models.md)). To
+> compare with published results, follow [Comparing results](docs/reproducing.md) instead.
 
 <details>
 <summary><b>Common options</b></summary>
